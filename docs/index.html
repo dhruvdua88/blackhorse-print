@@ -27,17 +27,19 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}
 </div>
 
 <div class="card">
-<h2><span class="n">2</span>Set up, first time only (Mac)</h2>
-<p>Open the folder and double-click <span class="file">Set up (run once).command</span>. A black window opens, installs what the tool needs and tests it. This takes a few minutes. When it says <b>All set</b>, press Return.</p>
+<h2><span class="n">2</span>Set up, first time only</h2>
+<p><b>On Windows:</b> open the folder and double-click <span class="file">Set up (run once).bat</span>. A black window opens and works through five steps: Python, LibreOffice, the PDF libraries, the tool, and a test. Say <b>Yes</b> each time Windows asks for permission. It takes 10 to 15 minutes. When it says <b>All set</b>, press any key.</p>
 <ul>
-<li>If the Mac says the file cannot be opened: right-click the file, choose <b>Open</b>, then <b>Open</b> again.</li>
-<li>If it says Homebrew is not installed: ask whoever looks after your computer to install it from brew.sh, then run the set-up file again. This is needed once per Mac.</li>
+<li>If Windows shows "Windows protected your PC": click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>If the window says set-up did not finish: select the text, copy it and send it to whoever looks after your computer. You can run the file again safely.</li>
 </ul>
+<p><b>On a Mac:</b> double-click <span class="file">Set up (run once).command</span>. If the Mac says the file cannot be opened, right-click it, choose <b>Open</b>, then <b>Open</b> again. It needs Homebrew (brew.sh) installed once on that Mac.</p>
+<p class="small">The Windows set-up is new and has not yet been tried on a Windows PC. The first person to run it should send back what the window says.</p>
 </div>
 
 <div class="card">
 <h2><span class="n">3</span>Start it, every time</h2>
-<p>Double-click <span class="file">Black Horse Print.command</span>. Your browser opens this screen:</p>
+<p>Double-click <span class="file">Black Horse Print.bat</span> on Windows, or <span class="file">Black Horse Print.command</span> on a Mac. Your browser opens this screen:</p>
 <img src="screen-start.png" alt="The Black Horse Print screen: a box to drop the utility file, settings for rupees, thousands or lakhs, and a Create print pack button">
 <ul>
 <li><b>Box 1:</b> drag the final utility file (the .xlsb) onto the dotted box, or click the box and pick it.</li>
@@ -59,7 +61,7 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}
 
 <div class="card">
 <h2>Good to know</h2>
-<details><summary>Does it work on Windows?</summary><p>Not by double-click yet. Windows needs a longer set-up and has not been tested. The steps are in the <a href="https://github.com/dhruvdua88/blackhorse-print#readme">README</a> under "Windows setup"; ask whoever looks after your computer.</p></details>
+<details><summary>Windows or Mac?</summary><p>Both. The tool was built and checked on a Mac. The Windows set-up file is new and still needs its first real run.</p></details>
 <details><summary>The set-up stopped with an error</summary><p>Select the text in the black window, copy it and send it to whoever looks after your computer. Nothing on your Mac has been damaged; you can run the set-up file again.</p></details>
 <details><summary>The balance sheet does not fit on one page</summary><p>Press <b>Edit print settings</b> on the screen. It opens a small Excel file where labels, order, page breaks and margins can be changed. Save it, then press <b>Re-create</b>.</p></details>
 <details><summary>Which utility versions does it read?</summary><p>Sch 3 Automation Tool versions 1.1.2 to 1.1.4, company format. LLP files are not supported.</p></details>

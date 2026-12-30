@@ -45,7 +45,7 @@ for writing.
 
 ### Windows setup (not tested: written from the WeasyPrint documentation)
 
-In this order:
+Easiest: double-click `Set up (run once).bat`, which does the steps below with winget. By hand, in this order:
 
 1. Python 3.12 or 3.13 from python.org (tick "Add python.exe to PATH").
 2. LibreOffice, default options (the tool looks in `C:\Program Files\LibreOffice\program`).
