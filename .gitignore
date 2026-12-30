@@ -1,0 +1,12 @@
+.venv/
+test_runs/
+scratch/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+SPEC_user_prompt.md
+*.xlsb
+*.xlsx
+*.pdf
+*.docx
